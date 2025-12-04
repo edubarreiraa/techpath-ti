@@ -1,0 +1,63 @@
+[
+{
+    "nome": "Como funcionam áreas profissionais de TI",
+    "descricao": "As áreas profissionais de TI são fundamentais para a eficiência e competitividade das empresas. Elas envolvem a criação, distribuição e gestão de soluções tecnológicas, que incluem hardwares, softwares, tecnologias de comunicação e serviços relacionados.",
+    "link": "https://blog.betrybe.com/carreira/principais-areas-de-ti/" 
+},
+{
+    "nome": "Quais são as principais carreiras em TI",
+    "descricao": "As principais carreiras em TI abrangem uma variedade de funções especializadas, cada uma com suas próprias responsabilidades e requisitos de habilidades. Algumas das carreiras mais comuns incluem desenvolvedor de software, administrador de sistemas, analista de segurança da informação, engenheiro de dados, cientista de dados, gerente de projetos de TI, entre outras.",
+    "link": "https://blog.betrybe.com/carreira/carreiras-em-ti/"
+
+},
+{
+    "nome": "Como ingressar na área de TI",
+    "descricao": "Para ingressar na área de TI, é importante adquirir uma base sólida de conhecimentos técnicos e habilidades práticas. Isso pode ser feito por meio de cursos técnicos, graduação em áreas relacionadas à tecnologia, bootcamps de programação, certificações específicas e participação em projetos práticos.",
+    "link": "https://blog.betrybe.com/carreira/como-entrar-na-area-de-ti/"
+},
+{
+    "nome": "Qual é a diferença entre Frontend e Backend",
+    "descricao": "Frontend é a parte visível da aplicação com a qual o usuário interage diretamente, responsável pela interface e experiência do usuário. Backend é a parte não visível, que funciona nos servidores e gerencia banco de dados, lógica de negócio e autenticação.",
+    "link": "https://blog.betrybe.com/tecnologia/frontend-vs-backend/"
+},
+{
+    "nome": "Quanto tempo leva para aprender programação",
+    "descricao": "O tempo para aprender programação varia conforme o dedicação e o caminho escolhido. Geralmente, em bootcamps intensivos leva de 3 a 6 meses para adquirir conhecimentos básicos. Em cursos convencionais ou autoaprendizado, pode levar de 6 meses a 2 anos para atingir um nível profissional.",
+    "link": "https://blog.betrybe.com/carreira/quanto-tempo-leva-para-aprender-programacao/"
+},
+{
+    "nome": "Qual linguagem de programação aprender primeiro",
+    "descricao": "As melhores opções para começar são Python, JavaScript e Java. Python é conhecida por sua sintaxe simples e clara. JavaScript é essencial para desenvolvimento web. Java é poderosa e muito usada em grandes empresas. A escolha depende de seus objetivos profissionais.",
+    "link": "https://blog.betrybe.com/programacao/linguagem-de-programacao-para-iniciantes/"
+},
+{
+    "nome": "O que é DevOps e qual sua importância",
+    "descricao": "DevOps é uma cultura e conjunto de práticas que combina desenvolvimento de software (Dev) com operações de TI (Ops). Visa melhorar a colaboração, automatizar processos, acelerar a entrega de software e garantir maior qualidade e confiabilidade das aplicações.",
+    "link": "https://blog.betrybe.com/tecnologia/devops/"
+},
+{
+    "nome": "Qual é o salário médio de um desenvolvedor em TI",
+    "descricao": "O salário de um desenvolvedor em TI varia conforme experiência, especialização, localização e empresa. Um desenvolvedor junior pode receber entre R$ 3.000 a R$ 5.000, pleno entre R$ 6.000 a R$ 10.000, e senior entre R$ 12.000 a R$ 20.000 ou mais.",
+    "link": "https://www.glassdoor.com.br/Salarios/desenvolvedor-de-software-salario-SRCH_KO0,23.htm"
+},
+{
+    "nome": "O que é um certificado profissional em TI",
+    "descricao": "Certificados profissionais são credenciais que comprovam o domínio em áreas específicas de TI. Exemplos incluem AWS Certified, Microsoft Azure, Cisco CCNA, CompTIA A+. São reconhecidos pelo mercado e podem aumentar as oportunidades de emprego e remuneração.",
+    "link": "https://blog.betrybe.com/carreira/certificacoes-em-ti/"
+},
+{
+    "nome": "Como construir um portfólio em TI",
+    "descricao": "Um portfólio deve conter projetos reais demonstrando suas habilidades. Inclua repositórios no GitHub, projetos pessoais, contribuições em projetos open source, aplicações web, aplicativos mobile ou ferramentas úteis. Documente bem cada projeto explicando objetivos, tecnologias usadas e resultados.",
+    "link": "https://blog.betrybe.com/carreira/portfolio-de-programador/"
+},
+{
+    "nome": "Qual é a importância do soft skills em TI",
+    "descricao": "Soft skills como comunicação, trabalho em equipe, resiliência e criatividade são essenciais em TI. Profissionais com boas soft skills conseguem melhor colaboração com colegas, resolvem problemas mais eficientemente e progridem mais rapidamente na carreira.",
+    "link": "https://blog.betrybe.com/carreira/soft-skills-para-programadores/"
+},
+{
+    "nome": "Qual é o mercado de trabalho em TI no Brasil",
+    "descricao": "O mercado de TI no Brasil está em expansão, com alta demanda por profissionais qualificados. Há oportunidades em startups, grandes empresas, multinacionais e agências. O Brasil é um polo importante de desenvolvimento de software e centro de serviços tecnológicos na América Latina.",
+    "link": "https://blog.betrybe.com/carreira/mercado-de-ti-no-brasil/"
+}
+]
