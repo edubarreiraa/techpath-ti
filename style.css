@@ -5,10 +5,10 @@
 }
 
 :root {
-    --primary-color: #8ab4f8; /* Cor primária (azul claro) */
-    --secondary-color: #e8eaed; /* Cor secundária (cinza claro) */
-    --tertiary-color: #9aa0a6; /* Cor terciária (cinza médio) */
-    --bg-color: #202124; /* Cor de fundo (cinza escuro) */
+    --primary-color: #1eff00; /* Cor primária  */
+    --secondary-color: #ffffff; /* Cor secundária  */
+    --tertiary-color: #ffffff; /* Cor terciária  */
+    --bg-color: #000000; /* Cor de fundo */
 }
 
 body {

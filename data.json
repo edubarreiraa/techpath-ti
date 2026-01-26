@@ -1,42 +1,318 @@
 [
-{
+  {
     "nome": "Como funcionam áreas profissionais de TI",
     "descricao": "As áreas profissionais de TI são fundamentais para a eficiência e competitividade das empresas. Elas envolvem a criação, distribuição e gestão de soluções tecnológicas, que incluem hardwares, softwares, tecnologias de comunicação e serviços relacionados.",
-    "link": "https://blog.betrybe.com/carreira/principais-areas-de-ti/" 
-},
-{
+    "link": "https://blog.betrybe.com/carreira/principais-areas-de-ti/"
+  },
+  {
     "nome": "Quais são as principais carreiras em TI",
     "descricao": "As principais carreiras em TI abrangem uma variedade de funções especializadas, cada uma com suas próprias responsabilidades e requisitos de habilidades. Algumas das carreiras mais comuns incluem desenvolvedor de software, administrador de sistemas, analista de segurança da informação, engenheiro de dados, cientista de dados, gerente de projetos de TI, entre outras.",
     "link": "https://blog.betrybe.com/carreira/principais-areas-de-ti/"
-},
-{
+  },
+  {
     "nome": "Como ingressar na área de TI",
     "descricao": "Escolha uma área de interesse, Busque cursos e certificações, Pratique com projetos reais, Participe de comunidades.",
     "link": "https://www.canalti.com.br/tecnologia-da-informacao/carreira-em-ti-por-onde-comecar-e-qual-a-melhor-area-de-ti-para-iniciantes"
-},
-{
+  },
+  {
     "nome": "Qual é a diferença entre Frontend e Backend",
     "descricao": "A principal diferença entre os dois está no foco de atuação. O Front-end trabalha diretamente com a interface e a interação do usuário, enquanto o Back-end gerencia os dados e a lógica que suportam essas interações. Ambos são interdependentes e colaboram para criar aplicações completas e funcionais.",
     "link": "https://www.alura.com.br/artigos/o-que-e-front-end-e-back-end"
-},
-{
+  },
+  {
     "nome": "Quanto tempo leva para aprender programação",
     "descricao": "Aprender programação é um processo que pode variar de pessoa para pessoa, dependendo de fatores como experiência prévia, dedicação e recursos de aprendizado utilizados. No geral, o tempo necessário para aprender programação pode levar de seis meses a um ano de estudo, mas isso pode variar. Para quem já tem uma base em lógica de programação ou matemática, o aprendizado pode ser mais rápido. A prática constante e a dedicação são essenciais para acelerar o aprendizado.",
     "link": "https://www.devmedia.com.br/quanto-tempo-leva-para-aprender-a-programar/43672"
-},
-{
+  },
+  {
     "nome": "Qual linguagem de programação aprender primeiro",
     "descricao": "A escolha da primeira linguagem de programação depende dos seus objetivos e interesses. Algumas linguagens populares para iniciantes incluem Python, JavaScript e Ruby, devido à sua sintaxe simples e ampla aplicação em diferentes áreas, como desenvolvimento web, ciência de dados e automação.",
     "link": "https://logap.com.br/blog/qual-linguagem-programacao-aprender-primeiro/"
-},
-{
+  },
+  {
     "nome": "Análise de foto para destacar o seu perfil no LinkedIn",
-    "descricao": "",
-    "link": ""
-},
-{
+    "descricao": "Use esse site para analisar sua foto de perfil no LinkedIn e receber dicas para melhorá-la, aumentando suas chances de causar uma boa impressão.",
+    "link": "https://www.snappr.com/photo-analyzer/"
+  },
+  {
     "nome": "Qual é a importância do soft skills em TI",
     "descricao": "As soft skills são habilidades comportamentais que incluem comunicação, empatia, resolução de problemas e trabalho em equipe. Elas são cruciais para o sucesso profissional, pois complementam as hard skills (habilidades técnicas) e ajudam na construção de relacionamentos eficazes no ambiente de trabalho.",
     "link": "https://escolakoru.com.br/blog/post/soft-skills-o-que-sao"
-}
+  },
+  {
+    "nome": "Como migrar aplicações para a Nuvem (Cloud Computing)?",
+    "descricao": "Entender os modelos de serviço (IaaS, PaaS, SaaS) e as principais plataformas como AWS, Azure e GCP, focando em arquitetura serverless.",
+    "link": "https://aws.amazon.com/pt/cloud-computing/",
+    "tags": [
+      "cloud computing",
+      "devops",
+      "infraestrutura",
+      "arquitetura de software",
+      "migracao"
+    ]
+  },
+  {
+    "nome": "Qual o papel do SRE (Site Reliability Engineering) e como se tornar um?",
+    "descricao": "Entender as práticas de engenharia de confiabilidade do site, focando em automação, monitoramento e latência, diferentemente do DevOps tradicional.",
+    "link": "https://sre.google/",
+    "tags": [
+      "devops",
+      "confiabilidade",
+      "infraestrutura",
+      "carreira"
+    ]
+  },
+  {
+    "nome": "Como começar na área de Machine Learning e Inteligência Artificial?",
+    "descricao": "Guia sobre os fundamentos matemáticos, linguagens necessárias (Python), bibliotecas principais (TensorFlow, PyTorch) e tipos de modelos de IA.",
+    "link": "https://www.ibm.com/topics/machine-learning",
+    "tags": [
+      "inteligencia artificial",
+      "data science",
+      "carreira",
+      "linguagem de programacao"
+    ]
+  },
+  {
+    "nome": "Next.js é obrigatório para o desenvolvimento Frontend e Full Stack?",
+    "descricao": "Exploração sobre o uso de Next.js para renderização Server-Side Rendering (SSR) e Static Site Generation (SSG) no ecossistema React.",
+    "link": "https://nextjs.org/",
+    "tags": [
+      "frontend",
+      "framework",
+      "react",
+      "full stack"
+    ]
+  },
+  {
+    "nome": "Quais são as melhores práticas de CI/CD (Continuous Integration and Continuous Delivery)?",
+    "descricao": "Metodologias e ferramentas (Jenkins, GitLab CI, GitHub Actions) para automatizar o build, teste e deploy de aplicações de forma segura e rápida.",
+    "link": "https://about.gitlab.com/topics/ci-cd/",
+    "tags": [
+      "devops",
+      "automacao",
+      "metodologia",
+      "ferramentas"
+    ]
+  },
+  {
+    "nome": "Como otimizar meu portfólio de código (GitHub) para vagas internacionais?",
+    "descricao": "Dicas sobre documentação em inglês, uso de licenças, projetos complexos e como apresentar o impacto dos projetos desenvolvidos.",
+    "link": "https://docs.github.com/en/get-started/on-github/about-github-for-developers",
+    "tags": [
+      "carreira",
+      "portifolio",
+      "trabalho remoto",
+      "soft skills"
+    ]
+  },
+  {
+    "nome": "Quais são os primeiros passos na carreira de Segurança da Informação (Cybersecurity)?",
+    "descricao": "Visão geral sobre as áreas (Pentest, GRC, Blue/Red Team) e certificações essenciais como CompTIA Security+ e CEH.",
+    "link": "https://www.isc2.org/",
+    "tags": [
+      "seguranca da informacao",
+      "carreira",
+      "certificacao",
+      "tecnologia"
+    ]
+  },
+  {
+    "nome": "Diferença crucial entre Engenheiro de Dados e Cientista de Dados.",
+    "descricao": "Esclarecimento sobre o foco do Engenheiro (infraestrutura e pipeline de dados) versus o foco do Cientista (análise estatística e modelos preditivos).",
+    "link": "https://dataengineering.wiki/",
+    "tags": [
+      "data science",
+      "engenharia de dados",
+      "big data",
+      "carreira"
+    ]
+  },
+  {
+    "nome": "O que é e como aplicar a metodologia Scrum na prática?",
+    "descricao": "Entendimento dos papéis (Scrum Master, Product Owner, Time de Desenvolvimento), cerimônias (Daily, Sprint Review) e artefatos (Product Backlog).",
+    "link": "https://www.scrum.org/resources/what-is-scrum",
+    "tags": [
+      "metodologia",
+      "agile",
+      "gestao de projetos",
+      "produtividade"
+    ]
+  },
+  {
+    "nome": "Microsserviços vs. Arquitetura Monolítica: Quando usar cada um?",
+    "descricao": "Análise dos prós e contras de cada modelo arquitetural, focando em escalabilidade, manutenção e custo de desenvolvimento.",
+    "link": "https://www.martinfowler.com/articles/microservices.html",
+    "tags": [
+      "arquitetura de software",
+      "backend",
+      "escalabilidade",
+      "decisao tecnica"
+    ]
+  },
+  {
+    "nome": "As ferramentas No-Code/Low-Code ameaçam a carreira do desenvolvedor?",
+    "descricao": "Discussão sobre como plataformas como Bubble ou Mendix se integram ou substituem o trabalho de desenvolvimento tradicional em certas aplicações.",
+    "link": "https://www.gartner.com/en/information-technology/glossary/low-code-application-platforms",
+    "tags": [
+      "tendencias",
+      "carreira",
+      "low code",
+      "mercado de trabalho"
+    ]
+  },
+  {
+    "nome": "Como configurar e otimizar um bundler (Webpack, Vite) em projetos Frontend?",
+    "descricao": "Entender o processo de empacotamento (bundling), tree shaking, code splitting e hot module replacement para performance de aplicações.",
+    "link": "https://vitejs.dev/",
+    "tags": [
+      "frontend",
+      "ferramentas",
+      "javascript",
+      "performance"
+    ]
+  },
+  {
+    "nome": "O que diferencia um Desenvolvedor Pleno de um Desenvolvedor Sênior?",
+    "descricao": "Critérios de avaliação de senioridade, focando em autonomia, capacidade de mentoria, ownership de projetos e decisões arquiteturais.",
+    "link": "https://roadmap.sh/guides/senior-developer-guide",
+    "tags": [
+      "carreira",
+      "senioridade",
+      "desenvolvimento",
+      "soft skills"
+    ]
+  },
+  {
+    "nome": "Qual a importância e os tipos de Testes em desenvolvimento de software?",
+    "descricao": "Diferença entre Testes Unitários, de Integração, Funcionais e E2E (End-to-End), e as ferramentas mais usadas (Jest, Cypress, Selenium).",
+    "link": "https://martinfowler.com/bliki/UnitTest.html",
+    "tags": [
+      "qualidade de codigo",
+      "ferramentas",
+      "metodologia",
+      "backend"
+    ]
+  },
+  {
+    "nome": "Vale a pena aprender React Native ou Flutter para desenvolvimento Mobile em 2024?",
+    "descricao": "Comparativo entre as tecnologias de desenvolvimento cross-platform, focando na performance nativa, ecossistema e demanda de mercado.",
+    "link": "https://reactnative.dev/showcase",
+    "tags": [
+      "mobile",
+      "framework",
+      "tecnologia",
+      "demanda"
+    ]
+  },
+  {
+    "nome": "Quando escolher SQL (PostgreSQL) e quando usar NoSQL (MongoDB)?",
+    "descricao": "Guia para decisão de bancos de dados baseada na estrutura dos dados, necessidade de ACID compliance e escalabilidade horizontal da aplicação.",
+    "link": "https://www.mongodb.com/nosql-explained",
+    "tags": [
+      "banco de dados",
+      "backend",
+      "arquitetura de software",
+      "tecnologia"
+    ]
+  },
+  {
+    "nome": "Como negociar um salário competitivo e justo na área de TI?",
+    "descricao": "Estratégias para pesquisa de mercado, como apresentar valor e a melhor forma de responder à pergunta 'qual sua pretensão salarial'.",
+    "link": "https://www.hays.com/salary-guide",
+    "tags": [
+      "carreira",
+      "salarios",
+      "negociacao",
+      "mercado de trabalho"
+    ]
+  },
+  {
+    "nome": "Qual o papel do Product Designer e como transicionar para UX/UI?",
+    "descricao": "Diferença entre UX (Experiência do Usuário) e UI (Interface do Usuário), ferramentas (Figma) e a importância do design centrado no usuário (UCD).",
+    "link": "https://www.nngroup.com/articles/usability-101-introduction-to-usability/",
+    "tags": [
+      "ux/ui",
+      "design",
+      "carreira",
+      "produto"
+    ]
+  },
+  {
+    "nome": "Dominando Docker e Kubernetes: Por onde começar a containerização?",
+    "descricao": "Fundamentos de containers, orquestração, criação de imagens Docker e deployment em clusters Kubernetes (K8s) para ambientes de produção.",
+    "link": "https://www.docker.com/get-started/kubernetes/",
+    "tags": [
+      "devops",
+      "containers",
+      "infraestrutura",
+      "ferramentas"
+    ]
+  },
+  {
+    "nome": "Certificações importantes para quem quer ser um Hacker Ético (Pentester).",
+    "descricao": "Lista das certificações mais reconhecidas internacionalmente na área de testes de invasão e análise de vulnerabilidades.",
+    "link": "https://www.eccouncil.org/programs/certified-ethical-hacker-ceh/",
+    "tags": [
+      "seguranca da informacao",
+      "certificacao",
+      "carreira",
+      "hacker etico"
+    ]
+  },
+  {
+    "nome": "Oportunidades de carreira no desenvolvimento Blockchain (Solidity e Web3).",
+    "descricao": "Exploração sobre o desenvolvimento de Smart Contracts, DApps e o ecossistema Web3, focando na linguagem Solidity e redes como Ethereum.",
+    "link": "https://ethereum.org/en/developers/",
+    "tags": [
+      "web3",
+      "blockchain",
+      "desenvolvimento",
+      "tendencias"
+    ]
+  },
+  {
+    "nome": "Como modernizar e refatorar um código legado (Refactoring)?",
+    "descricao": "Técnicas e estratégias para melhorar a qualidade do código, reduzir dívida técnica e migrar sistemas antigos para novas tecnologias sem quebrar a produção.",
+    "link": "https://refactoring.com/",
+    "tags": [
+      "qualidade de codigo",
+      "arquitetura de software",
+      "backend",
+      "metodologia"
+    ]
+  },
+  {
+    "nome": "Por que a Acessibilidade Web (A11Y) é crucial e como implementá-la?",
+    "descricao": "A importância de seguir as diretrizes WCAG para garantir que aplicações possam ser usadas por pessoas com deficiência, e ferramentas de auditoria.",
+    "link": "https://www.w3.org/WAI/fundamentals/accessibility-intro/",
+    "tags": [
+      "frontend",
+      "boas praticas",
+      "legislacao",
+      "web"
+    ]
+  },
+  {
+    "nome": "Otimização de performance de aplicações web (Core Web Vitals).",
+    "descricao": "Entender as métricas essenciais de velocidade e experiência do usuário (LCP, FID, CLS) e como ferramentas como Lighthouse podem ajudar.",
+    "link": "https://web.dev/vitals/",
+    "tags": [
+      "performance",
+      "frontend",
+      "seo",
+      "metricas"
+    ]
+  },
+  {
+    "nome": "Melhores práticas para trabalho remoto em equipes distribuídas de TI.",
+    "descricao": "Dicas sobre comunicação assíncrona, gestão de fusos horários e ferramentas de colaboração para manter a produtividade em ambientes remotos.",
+    "link": "https://buffer.com/remote-work",
+    "tags": [
+      "trabalho remoto",
+      "soft skills",
+      "produtividade",
+      "equipes"
+    ]
+  }
 ]
