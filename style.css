@@ -90,6 +90,7 @@ div input:focus {
 
 main {
     overflow-y: scroll; /* Adiciona uma barra de rolagem vertical se o conteúdo exceder a altura */
+    overflow-x: hidden; /* Remove a barra de rolagem horizontal */
     max-width: 80rem; /* Largura máxima do conteúdo principal */
     margin: 0 auto; /* Centraliza o conteúdo principal horizontalmente */
     margin-top: 2rem; /* Margem no topo */
@@ -144,6 +145,199 @@ article a {
 
 article a:hover {
     text-decoration: underline; /* Adiciona sublinhado ao passar o mouse */
+}
+
+.secao-categorias {
+    margin: 3rem 0;
+    padding: 0 1rem;
+}
+
+.titulo-secao {
+    font-size: 2rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.card-categoria {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+    border: 1px solid #333333;
+    border-radius: 1rem;
+    padding: 2rem;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.card-categoria:hover {
+    border-color: var(--primary-color);
+    box-shadow: 0 8px 24px rgba(30, 255, 0, 0.15);
+    transform: translateY(-4px);
+}
+
+.icon-placeholder {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    background: rgba(30, 255, 0, 0.1);
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.card-categoria:hover .icon-placeholder {
+    background: rgba(30, 255, 0, 0.2);
+    transform: scale(1.1);
+}
+
+.card-categoria h3 {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    margin: 1rem 0 0.75rem 0;
+    font-weight: 600;
+}
+
+.card-categoria p {
+    color: var(--secondary-color);
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 0;
+    flex-grow: 1;
+}
+
+.secao-ferramentas {
+    margin: 3rem 0;
+    padding: 2rem;
+    text-align: center;
+}
+
+.titulo-ferramentas {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--secondary-color);
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.subtitulo-ferramentas {
+    font-size: 1rem;
+    color: var(--secondary-color);
+    margin-bottom: 2.5rem;
+}
+
+.subtitulo-ferramentas .destaque {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.grid-ferramentas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+}
+
+.card-ferramenta {
+    background: linear-gradient(135deg, rgba(0, 0, 0, 0.6) 0%, rgba(42, 42, 42, 0.3) 100%);
+    border: 1px solid #444444;
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.card-ferramenta::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(30, 255, 0, 0.05) 0%, transparent 100%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+}
+
+.card-ferramenta:hover {
+    border-color: var(--primary-color);
+    box-shadow: 0 8px 20px rgba(30, 255, 0, 0.2);
+    transform: translateY(-6px);
+}
+
+.card-ferramenta:hover::before {
+    opacity: 1;
+}
+
+.categoria-badge {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--bg-color);
+    padding: 0.4rem 0.8rem;
+    border-radius: 0.5rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.categoria-badge.linkedin {
+    background-color: #0a66c2;
+}
+
+.categoria-badge.leetcode {
+    background-color: #f89f1b;
+}
+
+.categoria-badge.remoteok {
+    background-color: #00a86b;
+}
+
+.categoria-badge.tottal {
+    background-color: #ff6b6b;
+}
+
+.card-ferramenta h3 {
+    font-size: 1rem;
+    color: var(--secondary-color);
+    margin: 1rem 0;
+    font-weight: 600;
+    line-height: 1.4;
+    min-height: 2.8rem;
+}
+
+.btn-clique {
+    display: inline-block;
+    background-color: #00d4ff;
+    color: var(--bg-color);
+    padding: 0.6rem 1.2rem;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+}
+
+.btn-clique:hover {
+    background-color: #00a8cc;
+    box-shadow: 0 4px 12px rgba(0, 212, 255, 0.3);
+    transform: scale(1.05);
 }
 
 .footer {
@@ -204,9 +398,25 @@ article a:hover {
     article:hover { /* Estilos para o article em telas menores */
         transform: none; /* Remove o efeito de escala ao passar o mouse */
     }
-}
 
-@media (max-width: 480px) {
+    .grid-cards {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .titulo-secao {
+        font-size: 1.5rem;
+    }
+
+    .grid-ferramentas {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1rem;
+    }
+
+    .titulo-ferramentas {
+        font-size: 1.5rem;
+    }
+}
     header h1 { /* Estilos para o h1 em telas com largura máxima de 480px */
         font-size: 1rem; /* Reduz ainda mais o tamanho da fonte */
         max-width: 70%; /* Define uma largura máxima */

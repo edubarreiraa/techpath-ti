@@ -1,5 +1,12 @@
-let cardContainer = document.querySelector(".card-container");
+let cardContainer = document.querySelector(".conteudo-dinamico");
 let dados = [];
+
+// Carregar dados automaticamente ao abrir a página
+async function carregarDados() {
+    let resposta = await fetch("data.json");
+    dados = await resposta.json();
+    renderizarCards(dados);
+}
 
 async function iniciarBusca() {
     if (dados.length === 0) {
@@ -35,3 +42,6 @@ function renderizarCards(lista) {
         cardContainer.appendChild(article);
     }
 }
+
+// Executar ao carregar a página
+document.addEventListener('DOMContentLoaded', carregarDados);
